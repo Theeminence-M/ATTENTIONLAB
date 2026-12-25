@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Test | ATTENTION LAB</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="navbar">
+        <a href="{{ url_for('home') }}" class="logo">
+            ATTENTION <span>LAB.</span>
+        </a>
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('screen_time') }}">Screen Time</a>
+            <a href="{{ url_for('reading_test') }}">Reading Test</a>
+        </nav>
+    </header>
+    <main>
+        <section class="memory-section">
+            <p class="eyebrow">COGNITIVE CHALLENGE / 01</p>
+            <h1>MEMORY TEST</h1>
+            <p>Remember the sequence. Recall the numbers.</p>
+
+            <div id="memoryGame">
+                <div class="memory-info">
+                    <span id="memoryLevel">LEVEL 1</span>
+                    <span id="memoryScore">SCORE: 0</span>
+                </div>
+                <p id="memoryStatus">Ready to challenge your memory?</p>
+                <div id="memorySequence">---</div>
+                <div id="memoryAnswerArea" hidden>
+                    <input
+                        type="text"
+                        id="memoryAnswer"
+                        placeholder="Enter the sequence"
+                        inputmode="numeric"
+                        autocomplete="off"
+                    >
+                    <button type="button" id="memorySubmit">
+                        SUBMIT ANSWER →
+                    </button>
+                </div>
+                <button type="button" id="memoryStart">
+                    START CHALLENGE →
+                </button>
+
+                <p id="memoryFeedback"></p>
+            </div>
+            <a href="{{ url_for('home') }}" class="memory-back">
+                ← BACK TO HOME
+            </a>
+        </section>
+    </main>
+    <script src="{{ url_for('static', filename='memory.js') }}"></script>
+</body>
+</html>

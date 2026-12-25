@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATTENTION LAB</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="{{ url_for('home') }}" class="logo">
+            ATTENTION <span>LAB.</span>
+        </a>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#tests">Tests</a>
+            <a href="{{ url_for('screen_time') }}">Screen Time</a>
+            <a href="{{ url_for('reading_test') }}">Reading Test</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="about">
+            <p class="eyebrow">UNDERSTAND YOUR DIGITAL HABITS</p>
+
+            <h1>
+                YOUR ATTENTION<br>
+                IS YOUR <span>POWER.</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore how your digital habits relate to your
+                attention, memory, and concentration.
+            </p>
+        </section>
+
+
+        <section class="tests-section" id="tests">
+            <p class="eyebrow">EXPLORE YOUR MIND</p>
+
+            <h2>Inside the Attention Lab</h2>
+
+            <div class="test-grid">
+
+                <div class="test-card">
+                    <span class="card-number">01</span>
+                    <h3>Screen Time</h3>
+                    <p>
+                        Explore your daily screen habits and
+                        how you spend time online.
+                    </p>
+                </div>
+
+                <div class="test-card">
+                    <span class="card-number">02</span>
+                    <h3>Focus Test</h3>
+                    <p>
+                        Try activities that explore your
+                        ability to maintain attention.
+                    </p>
+                </div>
+
+                <div class="test-card">
+                    <span class="card-number">03</span>
+                    <h3>Memory Test</h3>
+                    <p>
+                        Explore your short-term memory
+                        through interactive activities.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+<div class="home-actions">
+    <section class="screen-overview">
+        <p class="eyebrow">FIRST STEP</p>
+        <h2>Start with your screen habits.</h2>
+        <p>
+            Before exploring your cognitive performance,
+            let's understand how you use your devices.
+        </p>
+        <a href="{{ url_for('screen_time') }}" class="continue-btn">
+            EXPLORE SCREEN TIME →
+        </a>
+    </section>
+    <section class="challenges-section">
+        <p class="eyebrow">NEXT STEP</p>
+        <h2>Attention Challenges</h2>
+        <p>Explore different aspects of your cognitive performance.</p>
+
+        <div class="challenge-grid">
+
+            <div class="challenge-card">
+                <span>01 / MEMORY</span>
+                <h3>Memory Test</h3>
+                <p>Remember number sequences and test your recall.</p>
+                <a href="{{ url_for('memory_test') }}" class="challenge-btn">
+                    START MEMORY TEST →
+                </a>
+            </div>
+            <div class="challenge-card">
+                <span>02 / VISUAL ATTENTION</span>
+                <h3>Visual Attention</h3>
+                <p>Find the different symbol among similar patterns.</p>
+                <a href="#" class="challenge-btn disabled">
+                    ✌️🤮💔🤞😭
+                </a>
+            </div>
+        </div>
+    </section>
+</div>
+    </main>
+    <footer>
+        <p>ATTENTION LAB © 2026</p>
+        <p>Understand your habits. Explore your attention.</p>
+    </footer>
+</body>
+</html>
