@@ -1,9 +1,10 @@
-
 from flask import Flask, render_template, jsonify, request
 from random import choice
 
 app = Flask(__name__)
-
+@app.route("/test")
+def test():
+    return "FLASK IS WORKING!"
 # =========================
 # READING COMPREHENSION
 # QUESTION BANK
@@ -225,10 +226,11 @@ def generate_reading():
 @app.route("/memory-test")
 def memory_test():
     return render_template("memory-test.html")
-
+@app.route("/visual-attention")
+def visual_attention():
+    return render_template("visual-attention.html")
 # =========================
 # RUN WEBSITE
 # =========================
-
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="127.0.0.1", port=5001, debug=True, use_reloader=False)

@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Attention Test | ATTENTION <span>LAB.</span></title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="{{ url_for('home') }}" class="logo">ATTENTION <span>LAB.</span></a>
+        <div class="nav-links">
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('screen_time') }}">Screen Time</a>
+            <a href="{{ url_for('reading_test') }}">Reading Test</a>
+        </div>
+    </nav>
+
+    <main class="memory-section">
+        <section id="visualGame">
+
+            <h1>Visual Attention Test</h1>
+            <p>Find the symbol that is different from all the others.</p>
+
+            <div class="memory-info">
+                <p>Level: <span id="visualLevel">1</span></p>
+                <p>Score: <span id="visualScore">0</span></p>
+            </div>
+
+            <p id="visualStatus">Press START when you're ready.</p>
+
+            <div id="visualGrid"></div>
+
+            <button id="visualStart">START</button>
+
+            <p id="visualFeedback"></p>
+
+            <a href="{{ url_for('home') }}" class="memory-back">
+                Back to Home
+            </a>
+
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='visual-attention.js') }}"></script>
+</body>
+</html>
