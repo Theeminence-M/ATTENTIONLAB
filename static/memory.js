@@ -22,7 +22,7 @@ if (memoryStart) {
 
     function startGame() {
         score = 0;
-        level = 3;
+        level = 7;
         scoreDisplay.textContent = "SCORE: 0";
         startRound();
     }
