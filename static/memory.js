@@ -50,7 +50,7 @@ if (memoryStart) {
             statusDisplay.textContent = "ENTER THE NUMBERS YOU REMEMBER";
             answerArea.hidden = false;
             answerInput.focus();
-        }, 3000);
+        }, 5000);
     }
 
     function submitAnswer() {
