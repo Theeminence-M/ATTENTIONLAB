@@ -16,7 +16,7 @@ if (memoryStart) {
 
     let sequence = "";
     let score = 0;
-    let level = 3;
+    let level = 7;
     let active = false;
     let timer = null;
 
